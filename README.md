@@ -159,7 +159,7 @@ python3 test.py
 ```
 Expected Output Example:
 
-| Radeon AI PRO R9700 Ubuntu 26.04.1 LTS | Radeon AI PRO R9700 Ubuntu 24.04.5 LTS | Sixunited Notebook Ryzen AI 9 HX 470 Ubuntu 26.04.1 LTS |
+| Radeon AI PRO R9700 Ubuntu 26.04.1 LTS | Radeon AI PRO R9700 Ubuntu 24.04.5 LTS | Sixunited Notebook Ryzen AI 9 HX 470 Ubuntu 26.04.1 LTS | HP ZBook Ultra Ryzen AI MAX 390 Ubuntu 26.04.1 LTS |
 |--------|--------|--------|--------|
 | ![](https://github.com/user-attachments/assets/1005e14d-45b5-4b68-a9c6-e9a76efa29bf) | ![](https://github.com/user-attachments/assets/43b5aae1-0202-4734-bddd-a104d2fdfc8d) | ![](https://github.com/user-attachments/assets/2cadf0f0-8746-46ed-ab30-66b3414b4d90) | ![](https://github.com/user-attachments/assets/8a24f0f4-ed02-459a-a6ff-93280fa02c1e) |
 
